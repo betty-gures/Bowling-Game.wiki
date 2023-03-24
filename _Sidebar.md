@@ -3,7 +3,7 @@
 
 
 
-**Wiki [Home](https://github.com/betty-gures/Passthrough-Bowling-Game/wiki)**
+**Wiki [Home](https://github.com/betty-gures/Bowling-Game/wiki)**
 
 
 
@@ -12,4 +12,4 @@
 
 **Requirements**
 
-* [**Requirements:** Core and Strech Goals](https://github.com/betty-gures/Passthrough-Bowling-Game/wiki/Requirements)
+* [**Requirements:** Core and Strech Goals](https://github.com/betty-gures/Bowling-Game/wikiRequirements)
